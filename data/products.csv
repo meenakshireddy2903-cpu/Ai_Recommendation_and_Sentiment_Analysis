@@ -1,0 +1,251 @@
+product_id,product_name,category,subcategory,brand,price,rating,num_reviews,description
+PROD00001,Gaming Mouse 1,Electronics,Computers,Nova,25661,3.6,932,Gaming Mouse 1 from the Electronics category. Designed for computers usage.
+PROD00002,Sunscreen 2,Beauty,Personal Care,MaxLife,20273,4.1,756,Sunscreen 2 from the Beauty category. Designed for personal care usage.
+PROD00003,Shampoo 3,Beauty,Fragrance,Nova,41352,3.5,463,Shampoo 3 from the Beauty category. Designed for fragrance usage.
+PROD00004,Software Engineering 4,Books,Business,UrbanX,17902,4.4,689,Software Engineering 4 from the Books category. Designed for business usage.
+PROD00005,Wall Decor 5,Home,Storage,UrbanX,40337,4.0,232,Wall Decor 5 from the Home category. Designed for storage usage.
+PROD00006,Cotton T-Shirt 6,Fashion,Accessories,UrbanX,18649,4.8,412,Cotton T-Shirt 6 from the Fashion category. Designed for accessories usage.
+PROD00007,Moisturizer 7,Beauty,Skincare,Nova,66775,4.3,1201,Moisturizer 7 from the Beauty category. Designed for skincare usage.
+PROD00008,Sports Bag 8,Sports,Cricket,TechPro,5103,4.1,1123,Sports Bag 8 from the Sports category. Designed for cricket usage.
+PROD00009,Football 9,Sports,Cricket,UrbanX,51744,3.4,1217,Football 9 from the Sports category. Designed for cricket usage.
+PROD00010,Data Science 10,Books,AI,Prime,65982,4.0,822,Data Science 10 from the Books category. Designed for ai usage.
+PROD00011,Face Wash 11,Beauty,Personal Care,TechPro,22036,4.5,297,Face Wash 11 from the Beauty category. Designed for personal care usage.
+PROD00012,Bedsheet 12,Home,Furniture,MaxLife,74461,4.3,309,Bedsheet 12 from the Home category. Designed for furniture usage.
+PROD00013,Database Systems 13,Books,Business,Nova,28980,4.5,484,Database Systems 13 from the Books category. Designed for business usage.
+PROD00014,Wireless Earbuds 14,Electronics,Computers,TechPro,5909,4.3,1070,Wireless Earbuds 14 from the Electronics category. Designed for computers usage.
+PROD00015,Body Lotion 15,Beauty,Fragrance,Prime,6385,3.1,1338,Body Lotion 15 from the Beauty category. Designed for fragrance usage.
+PROD00016,Perfume 16,Beauty,Skincare,UrbanX,34812,4.2,1177,Perfume 16 from the Beauty category. Designed for skincare usage.
+PROD00017,Formal Shirt 17,Fashion,Jackets,UrbanX,10501,4.0,780,Formal Shirt 17 from the Fashion category. Designed for jackets usage.
+PROD00018,Formal Shirt 18,Fashion,Accessories,UrbanX,45523,4.0,997,Formal Shirt 18 from the Fashion category. Designed for accessories usage.
+PROD00019,Skipping Rope 19,Sports,Fitness,TechPro,57957,3.3,167,Skipping Rope 19 from the Sports category. Designed for fitness usage.
+PROD00020,Cricket Bat 20,Sports,Outdoor,TechPro,24797,3.3,1242,Cricket Bat 20 from the Sports category. Designed for outdoor usage.
+PROD00021,Artificial Intelligence 21,Books,Programming,Prime,43582,4.4,996,Artificial Intelligence 21 from the Books category. Designed for programming usage.
+PROD00022,Cloud Computing 22,Books,Business,TechPro,21433,4.3,851,Cloud Computing 22 from the Books category. Designed for business usage.
+PROD00023,Wireless Headphones 23,Electronics,Smartphones,TechPro,21418,3.3,1059,Wireless Headphones 23 from the Electronics category. Designed for smartphones usage.
+PROD00024,Smartphone 24,Electronics,Accessories,Nova,22101,3.5,378,Smartphone 24 from the Electronics category. Designed for accessories usage.
+PROD00025,Sports Bag 25,Sports,Cricket,MaxLife,2739,4.8,1500,Sports Bag 25 from the Sports category. Designed for cricket usage.
+PROD00026,Machine Learning 26,Books,AI,TechPro,59176,4.2,975,Machine Learning 26 from the Books category. Designed for ai usage.
+PROD00027,Cookware Set 27,Home,Furniture,Prime,19004,4.6,382,Cookware Set 27 from the Home category. Designed for furniture usage.
+PROD00028,Running Bottle 28,Sports,Yoga,TechPro,45213,4.8,1231,Running Bottle 28 from the Sports category. Designed for yoga usage.
+PROD00029,Cricket Bat 29,Sports,Fitness,Prime,50822,3.3,43,Cricket Bat 29 from the Sports category. Designed for fitness usage.
+PROD00030,Track Pants 30,Fashion,Accessories,Prime,19902,4.2,373,Track Pants 30 from the Fashion category. Designed for accessories usage.
+PROD00031,Dining Set 31,Home,Appliances,Nova,69954,4.0,250,Dining Set 31 from the Home category. Designed for appliances usage.
+PROD00032,Smartphone 32,Electronics,Wearables,MaxLife,70984,4.7,1399,Smartphone 32 from the Electronics category. Designed for wearables usage.
+PROD00033,Computer Networks 33,Books,Business,Prime,48845,4.7,1438,Computer Networks 33 from the Books category. Designed for business usage.
+PROD00034,Cricket Bat 34,Sports,Cricket,Prime,50268,3.7,1436,Cricket Bat 34 from the Sports category. Designed for cricket usage.
+PROD00035,Gym Gloves 35,Sports,Fitness,TechPro,33659,4.0,486,Gym Gloves 35 from the Sports category. Designed for fitness usage.
+PROD00036,Gaming Mouse 36,Electronics,Computers,MaxLife,53861,3.5,21,Gaming Mouse 36 from the Electronics category. Designed for computers usage.
+PROD00037,Deep Learning 37,Books,Programming,MaxLife,15743,4.0,778,Deep Learning 37 from the Books category. Designed for programming usage.
+PROD00038,Database Systems 38,Books,Data Science,Prime,47782,3.2,882,Database Systems 38 from the Books category. Designed for data science usage.
+PROD00039,Software Engineering 39,Books,Fiction,UrbanX,70567,3.8,758,Software Engineering 39 from the Books category. Designed for fiction usage.
+PROD00040,Gym Gloves 40,Sports,Outdoor,TechPro,54461,4.1,1151,Gym Gloves 40 from the Sports category. Designed for outdoor usage.
+PROD00041,Study Table 41,Home,Furniture,MaxLife,73032,4.0,638,Study Table 41 from the Home category. Designed for furniture usage.
+PROD00042,Gym Gloves 42,Sports,Outdoor,TechPro,15907,4.5,924,Gym Gloves 42 from the Sports category. Designed for outdoor usage.
+PROD00043,Machine Learning 43,Books,Data Science,TechPro,66928,3.8,703,Machine Learning 43 from the Books category. Designed for data science usage.
+PROD00044,Yoga Mat 44,Sports,Yoga,TechPro,51299,4.9,20,Yoga Mat 44 from the Sports category. Designed for yoga usage.
+PROD00045,Power Bank 45,Electronics,Smartphones,MaxLife,57364,3.2,548,Power Bank 45 from the Electronics category. Designed for smartphones usage.
+PROD00046,Cotton T-Shirt 46,Fashion,Jeans,MaxLife,5247,4.4,830,Cotton T-Shirt 46 from the Fashion category. Designed for jeans usage.
+PROD00047,Running Bottle 47,Sports,Yoga,MaxLife,7830,4.9,368,Running Bottle 47 from the Sports category. Designed for yoga usage.
+PROD00048,Cloud Computing 48,Books,Business,Nova,26737,4.7,1071,Cloud Computing 48 from the Books category. Designed for business usage.
+PROD00049,Face Wash 49,Beauty,Haircare,MaxLife,67217,4.0,484,Face Wash 49 from the Beauty category. Designed for haircare usage.
+PROD00050,Yoga Mat 50,Sports,Running,UrbanX,31658,4.3,332,Yoga Mat 50 from the Sports category. Designed for running usage.
+PROD00051,Tablet 51,Electronics,Computers,UrbanX,52091,3.8,420,Tablet 51 from the Electronics category. Designed for computers usage.
+PROD00052,Dumbbells 52,Sports,Fitness,Nova,72335,3.6,1155,Dumbbells 52 from the Sports category. Designed for fitness usage.
+PROD00053,Resistance Bands 53,Sports,Outdoor,UrbanX,29960,4.2,408,Resistance Bands 53 from the Sports category. Designed for outdoor usage.
+PROD00054,Dining Set 54,Home,Storage,Nova,34522,3.4,1046,Dining Set 54 from the Home category. Designed for storage usage.
+PROD00055,Bluetooth Speaker 55,Electronics,Accessories,MaxLife,38867,3.7,249,Bluetooth Speaker 55 from the Electronics category. Designed for accessories usage.
+PROD00056,Skipping Rope 56,Sports,Outdoor,MaxLife,33085,4.4,782,Skipping Rope 56 from the Sports category. Designed for outdoor usage.
+PROD00057,Cricket Bat 57,Sports,Cricket,UrbanX,60441,4.4,1211,Cricket Bat 57 from the Sports category. Designed for cricket usage.
+PROD00058,Bluetooth Speaker 58,Electronics,Wearables,UrbanX,9153,3.8,461,Bluetooth Speaker 58 from the Electronics category. Designed for wearables usage.
+PROD00059,Database Systems 59,Books,Data Science,Prime,46580,4.0,29,Database Systems 59 from the Books category. Designed for data science usage.
+PROD00060,Artificial Intelligence 60,Books,AI,UrbanX,12489,3.8,710,Artificial Intelligence 60 from the Books category. Designed for ai usage.
+PROD00061,Smartphone 61,Electronics,Accessories,Prime,41438,3.7,1184,Smartphone 61 from the Electronics category. Designed for accessories usage.
+PROD00062,Lipstick 62,Beauty,Haircare,Prime,26469,3.5,505,Lipstick 62 from the Beauty category. Designed for haircare usage.
+PROD00063,Lipstick 63,Beauty,Haircare,TechPro,33027,4.7,739,Lipstick 63 from the Beauty category. Designed for haircare usage.
+PROD00064,Cotton T-Shirt 64,Fashion,Shoes,Nova,64873,4.2,1118,Cotton T-Shirt 64 from the Fashion category. Designed for shoes usage.
+PROD00065,Wireless Earbuds 65,Electronics,Wearables,MaxLife,41641,4.0,1186,Wireless Earbuds 65 from the Electronics category. Designed for wearables usage.
+PROD00066,Shampoo 66,Beauty,Fragrance,MaxLife,37034,3.8,1191,Shampoo 66 from the Beauty category. Designed for fragrance usage.
+PROD00067,Track Pants 67,Fashion,Shoes,Prime,62993,4.9,76,Track Pants 67 from the Fashion category. Designed for shoes usage.
+PROD00068,Gym Gloves 68,Sports,Outdoor,TechPro,60224,5.0,1440,Gym Gloves 68 from the Sports category. Designed for outdoor usage.
+PROD00069,Resistance Bands 69,Sports,Cricket,Nova,1848,4.3,787,Resistance Bands 69 from the Sports category. Designed for cricket usage.
+PROD00070,Resistance Bands 70,Sports,Fitness,UrbanX,34338,3.4,548,Resistance Bands 70 from the Sports category. Designed for fitness usage.
+PROD00071,Denim Jacket 71,Fashion,Jeans,MaxLife,45269,3.7,1031,Denim Jacket 71 from the Fashion category. Designed for jeans usage.
+PROD00072,Office Chair 72,Home,Furniture,UrbanX,48150,4.7,582,Office Chair 72 from the Home category. Designed for furniture usage.
+PROD00073,Dining Set 73,Home,Furniture,TechPro,30257,4.6,1486,Dining Set 73 from the Home category. Designed for furniture usage.
+PROD00074,Perfume 74,Beauty,Haircare,Prime,50222,3.4,316,Perfume 74 from the Beauty category. Designed for haircare usage.
+PROD00075,Bedsheet 75,Home,Kitchen,Prime,65782,3.3,1301,Bedsheet 75 from the Home category. Designed for kitchen usage.
+PROD00076,Resistance Bands 76,Sports,Yoga,Prime,39625,3.5,1172,Resistance Bands 76 from the Sports category. Designed for yoga usage.
+PROD00077,Bluetooth Speaker 77,Electronics,Wearables,TechPro,8168,3.4,530,Bluetooth Speaker 77 from the Electronics category. Designed for wearables usage.
+PROD00078,Wall Decor 78,Home,Kitchen,UrbanX,34347,3.7,1157,Wall Decor 78 from the Home category. Designed for kitchen usage.
+PROD00079,Resistance Bands 79,Sports,Outdoor,Nova,54269,3.2,1401,Resistance Bands 79 from the Sports category. Designed for outdoor usage.
+PROD00080,Sports Bag 80,Sports,Running,MaxLife,70873,3.3,592,Sports Bag 80 from the Sports category. Designed for running usage.
+PROD00081,Perfume 81,Beauty,Makeup,Prime,58879,4.8,790,Perfume 81 from the Beauty category. Designed for makeup usage.
+PROD00082,Tennis Racket 82,Sports,Outdoor,TechPro,22263,4.3,700,Tennis Racket 82 from the Sports category. Designed for outdoor usage.
+PROD00083,Dining Set 83,Home,Appliances,Prime,9650,3.2,713,Dining Set 83 from the Home category. Designed for appliances usage.
+PROD00084,Hoodie 84,Fashion,Jeans,UrbanX,35357,4.2,819,Hoodie 84 from the Fashion category. Designed for jeans usage.
+PROD00085,Face Serum 85,Beauty,Fragrance,MaxLife,68579,4.9,857,Face Serum 85 from the Beauty category. Designed for fragrance usage.
+PROD00086,Running Shoes 86,Fashion,T-Shirts,TechPro,31052,4.3,1445,Running Shoes 86 from the Fashion category. Designed for t-shirts usage.
+PROD00087,Artificial Intelligence 87,Books,Programming,TechPro,52340,3.2,140,Artificial Intelligence 87 from the Books category. Designed for programming usage.
+PROD00088,Coffee Maker 88,Home,Appliances,Nova,52336,4.0,180,Coffee Maker 88 from the Home category. Designed for appliances usage.
+PROD00089,Gaming Mouse 89,Electronics,Computers,TechPro,11349,4.3,808,Gaming Mouse 89 from the Electronics category. Designed for computers usage.
+PROD00090,Lipstick 90,Beauty,Haircare,UrbanX,58384,4.3,278,Lipstick 90 from the Beauty category. Designed for haircare usage.
+PROD00091,Yoga Mat 91,Sports,Running,Nova,47070,4.7,676,Yoga Mat 91 from the Sports category. Designed for running usage.
+PROD00092,Electric Kettle 92,Home,Storage,UrbanX,72197,3.9,1438,Electric Kettle 92 from the Home category. Designed for storage usage.
+PROD00093,Sports Bag 93,Sports,Running,MaxLife,60139,4.3,1312,Sports Bag 93 from the Sports category. Designed for running usage.
+PROD00094,Skipping Rope 94,Sports,Cricket,MaxLife,40886,4.8,996,Skipping Rope 94 from the Sports category. Designed for cricket usage.
+PROD00095,Dumbbells 95,Sports,Running,Prime,40651,3.7,542,Dumbbells 95 from the Sports category. Designed for running usage.
+PROD00096,Running Shoes 96,Fashion,Jeans,Nova,68891,4.6,289,Running Shoes 96 from the Fashion category. Designed for jeans usage.
+PROD00097,Body Lotion 97,Beauty,Makeup,MaxLife,1389,4.4,1017,Body Lotion 97 from the Beauty category. Designed for makeup usage.
+PROD00098,Coffee Maker 98,Home,Decor,Prime,38692,4.2,24,Coffee Maker 98 from the Home category. Designed for decor usage.
+PROD00099,Cricket Bat 99,Sports,Outdoor,Prime,73771,3.9,521,Cricket Bat 99 from the Sports category. Designed for outdoor usage.
+PROD00100,Formal Shirt 100,Fashion,Jackets,TechPro,34768,3.2,1290,Formal Shirt 100 from the Fashion category. Designed for jackets usage.
+PROD00101,Casual Shoes 101,Fashion,Accessories,UrbanX,37612,4.3,1099,Casual Shoes 101 from the Fashion category. Designed for accessories usage.
+PROD00102,Lipstick 102,Beauty,Fragrance,Nova,24207,3.3,236,Lipstick 102 from the Beauty category. Designed for fragrance usage.
+PROD00103,Deep Learning 103,Books,Business,Prime,35968,4.4,1017,Deep Learning 103 from the Books category. Designed for business usage.
+PROD00104,Running Shoes 104,Fashion,Jeans,TechPro,6804,4.9,55,Running Shoes 104 from the Fashion category. Designed for jeans usage.
+PROD00105,Sports Sneakers 105,Fashion,Shoes,UrbanX,16688,4.4,1499,Sports Sneakers 105 from the Fashion category. Designed for shoes usage.
+PROD00106,Bluetooth Speaker 106,Electronics,Smartphones,TechPro,2229,4.0,710,Bluetooth Speaker 106 from the Electronics category. Designed for smartphones usage.
+PROD00107,Wall Decor 107,Home,Decor,UrbanX,61075,4.4,74,Wall Decor 107 from the Home category. Designed for decor usage.
+PROD00108,Shampoo 108,Beauty,Skincare,Nova,35230,4.6,156,Shampoo 108 from the Beauty category. Designed for skincare usage.
+PROD00109,Football 109,Sports,Cricket,TechPro,33077,4.6,35,Football 109 from the Sports category. Designed for cricket usage.
+PROD00110,Tablet 110,Electronics,Smartphones,Prime,32695,4.5,78,Tablet 110 from the Electronics category. Designed for smartphones usage.
+PROD00111,Cotton T-Shirt 111,Fashion,Jackets,MaxLife,27620,3.9,1405,Cotton T-Shirt 111 from the Fashion category. Designed for jackets usage.
+PROD00112,Shampoo 112,Beauty,Makeup,Nova,72333,4.0,528,Shampoo 112 from the Beauty category. Designed for makeup usage.
+PROD00113,Cookware Set 113,Home,Decor,UrbanX,7126,4.7,456,Cookware Set 113 from the Home category. Designed for decor usage.
+PROD00114,Tablet 114,Electronics,Smartphones,UrbanX,2273,3.3,575,Tablet 114 from the Electronics category. Designed for smartphones usage.
+PROD00115,Gym Gloves 115,Sports,Fitness,TechPro,1469,4.9,1200,Gym Gloves 115 from the Sports category. Designed for fitness usage.
+PROD00116,Deep Learning 116,Books,Business,TechPro,48978,4.5,519,Deep Learning 116 from the Books category. Designed for business usage.
+PROD00117,Cotton T-Shirt 117,Fashion,Jackets,MaxLife,44656,4.9,1290,Cotton T-Shirt 117 from the Fashion category. Designed for jackets usage.
+PROD00118,Wireless Earbuds 118,Electronics,Audio,TechPro,70599,4.6,267,Wireless Earbuds 118 from the Electronics category. Designed for audio usage.
+PROD00119,Study Table 119,Home,Furniture,MaxLife,45822,4.6,908,Study Table 119 from the Home category. Designed for furniture usage.
+PROD00120,Python Programming 120,Books,Data Science,Prime,47244,4.4,523,Python Programming 120 from the Books category. Designed for data science usage.
+PROD00121,Power Bank 121,Electronics,Wearables,MaxLife,38927,4.1,1013,Power Bank 121 from the Electronics category. Designed for wearables usage.
+PROD00122,Slim Fit Jeans 122,Fashion,Accessories,MaxLife,45868,3.6,969,Slim Fit Jeans 122 from the Fashion category. Designed for accessories usage.
+PROD00123,Perfume 123,Beauty,Personal Care,TechPro,9326,4.1,930,Perfume 123 from the Beauty category. Designed for personal care usage.
+PROD00124,Perfume 124,Beauty,Makeup,UrbanX,59816,3.0,1316,Perfume 124 from the Beauty category. Designed for makeup usage.
+PROD00125,Football 125,Sports,Cricket,Nova,48019,4.6,499,Football 125 from the Sports category. Designed for cricket usage.
+PROD00126,Perfume 126,Beauty,Skincare,Prime,25185,4.0,1028,Perfume 126 from the Beauty category. Designed for skincare usage.
+PROD00127,Sports Bag 127,Sports,Running,UrbanX,42582,3.8,669,Sports Bag 127 from the Sports category. Designed for running usage.
+PROD00128,Mechanical Keyboard 128,Electronics,Audio,Nova,6036,4.7,275,Mechanical Keyboard 128 from the Electronics category. Designed for audio usage.
+PROD00129,Casual Jacket 129,Fashion,Shoes,Nova,63917,3.4,75,Casual Jacket 129 from the Fashion category. Designed for shoes usage.
+PROD00130,Tennis Racket 130,Sports,Cricket,MaxLife,33845,3.1,462,Tennis Racket 130 from the Sports category. Designed for cricket usage.
+PROD00131,Yoga Mat 131,Sports,Fitness,TechPro,64708,4.9,173,Yoga Mat 131 from the Sports category. Designed for fitness usage.
+PROD00132,Study Table 132,Home,Kitchen,MaxLife,54818,4.6,1460,Study Table 132 from the Home category. Designed for kitchen usage.
+PROD00133,Laptop 133,Electronics,Accessories,MaxLife,5627,4.5,632,Laptop 133 from the Electronics category. Designed for accessories usage.
+PROD00134,Mechanical Keyboard 134,Electronics,Smartphones,Nova,13566,4.5,1098,Mechanical Keyboard 134 from the Electronics category. Designed for smartphones usage.
+PROD00135,Cookware Set 135,Home,Furniture,MaxLife,32904,4.1,376,Cookware Set 135 from the Home category. Designed for furniture usage.
+PROD00136,Gym Gloves 136,Sports,Yoga,Nova,47217,4.3,1448,Gym Gloves 136 from the Sports category. Designed for yoga usage.
+PROD00137,Machine Learning 137,Books,Business,TechPro,23943,4.1,1043,Machine Learning 137 from the Books category. Designed for business usage.
+PROD00138,Perfume 138,Beauty,Haircare,MaxLife,58365,4.9,655,Perfume 138 from the Beauty category. Designed for haircare usage.
+PROD00139,Resistance Bands 139,Sports,Outdoor,Prime,56737,4.7,672,Resistance Bands 139 from the Sports category. Designed for outdoor usage.
+PROD00140,Sports Bag 140,Sports,Running,MaxLife,28338,3.8,1136,Sports Bag 140 from the Sports category. Designed for running usage.
+PROD00141,Database Systems 141,Books,AI,Prime,58953,4.9,10,Database Systems 141 from the Books category. Designed for ai usage.
+PROD00142,Software Engineering 142,Books,Programming,MaxLife,2435,4.0,628,Software Engineering 142 from the Books category. Designed for programming usage.
+PROD00143,Smartwatch 143,Electronics,Computers,TechPro,41574,3.0,1422,Smartwatch 143 from the Electronics category. Designed for computers usage.
+PROD00144,Perfume 144,Beauty,Personal Care,MaxLife,20577,3.2,952,Perfume 144 from the Beauty category. Designed for personal care usage.
+PROD00145,Shampoo 145,Beauty,Haircare,UrbanX,48413,4.8,521,Shampoo 145 from the Beauty category. Designed for haircare usage.
+PROD00146,Sports Sneakers 146,Fashion,Jeans,Nova,52701,4.1,455,Sports Sneakers 146 from the Fashion category. Designed for jeans usage.
+PROD00147,Database Systems 147,Books,Programming,Prime,22961,4.0,1422,Database Systems 147 from the Books category. Designed for programming usage.
+PROD00148,Machine Learning 148,Books,Fiction,MaxLife,39672,3.1,1190,Machine Learning 148 from the Books category. Designed for fiction usage.
+PROD00149,Coffee Maker 149,Home,Kitchen,UrbanX,45902,4.8,899,Coffee Maker 149 from the Home category. Designed for kitchen usage.
+PROD00150,Cookware Set 150,Home,Kitchen,MaxLife,1797,4.3,1304,Cookware Set 150 from the Home category. Designed for kitchen usage.
+PROD00151,Storage Box 151,Home,Kitchen,MaxLife,5696,3.6,1166,Storage Box 151 from the Home category. Designed for kitchen usage.
+PROD00152,Track Pants 152,Fashion,Jeans,TechPro,20378,3.1,814,Track Pants 152 from the Fashion category. Designed for jeans usage.
+PROD00153,Dining Set 153,Home,Appliances,MaxLife,12106,3.4,603,Dining Set 153 from the Home category. Designed for appliances usage.
+PROD00154,Bedsheet 154,Home,Furniture,UrbanX,11118,4.0,110,Bedsheet 154 from the Home category. Designed for furniture usage.
+PROD00155,Running Bottle 155,Sports,Cricket,Nova,52534,4.0,1439,Running Bottle 155 from the Sports category. Designed for cricket usage.
+PROD00156,Denim Jacket 156,Fashion,T-Shirts,MaxLife,26265,4.0,1345,Denim Jacket 156 from the Fashion category. Designed for t-shirts usage.
+PROD00157,Skipping Rope 157,Sports,Running,MaxLife,69013,3.5,156,Skipping Rope 157 from the Sports category. Designed for running usage.
+PROD00158,Face Serum 158,Beauty,Fragrance,MaxLife,12042,3.2,857,Face Serum 158 from the Beauty category. Designed for fragrance usage.
+PROD00159,Study Table 159,Home,Decor,TechPro,42338,3.7,1352,Study Table 159 from the Home category. Designed for decor usage.
+PROD00160,Smartphone 160,Electronics,Computers,UrbanX,58260,4.2,912,Smartphone 160 from the Electronics category. Designed for computers usage.
+PROD00161,Smartwatch 161,Electronics,Smartphones,UrbanX,20745,4.5,185,Smartwatch 161 from the Electronics category. Designed for smartphones usage.
+PROD00162,Smartwatch 162,Electronics,Audio,MaxLife,19655,4.7,599,Smartwatch 162 from the Electronics category. Designed for audio usage.
+PROD00163,Bluetooth Speaker 163,Electronics,Computers,UrbanX,59289,3.9,689,Bluetooth Speaker 163 from the Electronics category. Designed for computers usage.
+PROD00164,Casual Jacket 164,Fashion,Accessories,TechPro,71919,4.0,539,Casual Jacket 164 from the Fashion category. Designed for accessories usage.
+PROD00165,Sports Bag 165,Sports,Cricket,TechPro,2709,3.8,1368,Sports Bag 165 from the Sports category. Designed for cricket usage.
+PROD00166,Running Bottle 166,Sports,Fitness,TechPro,8177,3.6,1436,Running Bottle 166 from the Sports category. Designed for fitness usage.
+PROD00167,Yoga Mat 167,Sports,Outdoor,Prime,1391,3.1,1362,Yoga Mat 167 from the Sports category. Designed for outdoor usage.
+PROD00168,Moisturizer 168,Beauty,Makeup,Nova,38636,4.7,1339,Moisturizer 168 from the Beauty category. Designed for makeup usage.
+PROD00169,Office Chair 169,Home,Furniture,MaxLife,13354,4.8,1002,Office Chair 169 from the Home category. Designed for furniture usage.
+PROD00170,Dumbbells 170,Sports,Yoga,TechPro,26365,4.0,947,Dumbbells 170 from the Sports category. Designed for yoga usage.
+PROD00171,Yoga Mat 171,Sports,Fitness,TechPro,69690,3.6,1013,Yoga Mat 171 from the Sports category. Designed for fitness usage.
+PROD00172,Coffee Maker 172,Home,Furniture,UrbanX,46424,3.7,629,Coffee Maker 172 from the Home category. Designed for furniture usage.
+PROD00173,Sports Sneakers 173,Fashion,Accessories,Nova,34073,4.8,70,Sports Sneakers 173 from the Fashion category. Designed for accessories usage.
+PROD00174,Cricket Bat 174,Sports,Outdoor,TechPro,45097,4.8,1355,Cricket Bat 174 from the Sports category. Designed for outdoor usage.
+PROD00175,Formal Shirt 175,Fashion,Shoes,MaxLife,30108,3.8,1183,Formal Shirt 175 from the Fashion category. Designed for shoes usage.
+PROD00176,Sports Sneakers 176,Fashion,Jackets,MaxLife,43459,3.9,279,Sports Sneakers 176 from the Fashion category. Designed for jackets usage.
+PROD00177,Casual Shoes 177,Fashion,T-Shirts,MaxLife,26816,4.7,642,Casual Shoes 177 from the Fashion category. Designed for t-shirts usage.
+PROD00178,Data Science 178,Books,Fiction,Prime,19324,4.3,1166,Data Science 178 from the Books category. Designed for fiction usage.
+PROD00179,Cotton T-Shirt 179,Fashion,Jeans,MaxLife,70155,4.9,252,Cotton T-Shirt 179 from the Fashion category. Designed for jeans usage.
+PROD00180,Slim Fit Jeans 180,Fashion,Jeans,Nova,42070,4.8,857,Slim Fit Jeans 180 from the Fashion category. Designed for jeans usage.
+PROD00181,Wall Decor 181,Home,Decor,UrbanX,20216,4.6,228,Wall Decor 181 from the Home category. Designed for decor usage.
+PROD00182,Running Shoes 182,Fashion,T-Shirts,MaxLife,35277,4.2,1264,Running Shoes 182 from the Fashion category. Designed for t-shirts usage.
+PROD00183,Casual Jacket 183,Fashion,Accessories,TechPro,3717,3.7,1419,Casual Jacket 183 from the Fashion category. Designed for accessories usage.
+PROD00184,Electric Kettle 184,Home,Furniture,MaxLife,61740,4.4,775,Electric Kettle 184 from the Home category. Designed for furniture usage.
+PROD00185,Denim Jacket 185,Fashion,Jackets,Prime,18323,3.3,473,Denim Jacket 185 from the Fashion category. Designed for jackets usage.
+PROD00186,Wireless Headphones 186,Electronics,Wearables,UrbanX,54437,3.4,1384,Wireless Headphones 186 from the Electronics category. Designed for wearables usage.
+PROD00187,Cotton T-Shirt 187,Fashion,T-Shirts,TechPro,57876,4.7,1013,Cotton T-Shirt 187 from the Fashion category. Designed for t-shirts usage.
+PROD00188,Cloud Computing 188,Books,AI,TechPro,56339,3.8,95,Cloud Computing 188 from the Books category. Designed for ai usage.
+PROD00189,Resistance Bands 189,Sports,Cricket,Prime,70574,4.1,1452,Resistance Bands 189 from the Sports category. Designed for cricket usage.
+PROD00190,Bluetooth Speaker 190,Electronics,Accessories,Prime,60185,4.7,96,Bluetooth Speaker 190 from the Electronics category. Designed for accessories usage.
+PROD00191,Track Pants 191,Fashion,Accessories,Prime,5443,4.1,1067,Track Pants 191 from the Fashion category. Designed for accessories usage.
+PROD00192,Artificial Intelligence 192,Books,Programming,UrbanX,57912,3.8,633,Artificial Intelligence 192 from the Books category. Designed for programming usage.
+PROD00193,Shampoo 193,Beauty,Fragrance,Prime,38889,4.2,121,Shampoo 193 from the Beauty category. Designed for fragrance usage.
+PROD00194,Data Science 194,Books,Fiction,Prime,59503,3.2,1035,Data Science 194 from the Books category. Designed for fiction usage.
+PROD00195,Gaming Mouse 195,Electronics,Smartphones,MaxLife,18033,3.8,672,Gaming Mouse 195 from the Electronics category. Designed for smartphones usage.
+PROD00196,Bedsheet 196,Home,Kitchen,Prime,26766,4.8,194,Bedsheet 196 from the Home category. Designed for kitchen usage.
+PROD00197,Shampoo 197,Beauty,Makeup,Nova,12251,3.2,930,Shampoo 197 from the Beauty category. Designed for makeup usage.
+PROD00198,Machine Learning 198,Books,AI,MaxLife,50642,4.5,1057,Machine Learning 198 from the Books category. Designed for ai usage.
+PROD00199,Gym Gloves 199,Sports,Running,MaxLife,50185,3.1,359,Gym Gloves 199 from the Sports category. Designed for running usage.
+PROD00200,Shampoo 200,Beauty,Personal Care,TechPro,19252,3.4,1468,Shampoo 200 from the Beauty category. Designed for personal care usage.
+PROD00201,Laptop 201,Electronics,Wearables,UrbanX,58790,3.6,380,Laptop 201 from the Electronics category. Designed for wearables usage.
+PROD00202,Smartwatch 202,Electronics,Smartphones,Nova,33474,3.0,1029,Smartwatch 202 from the Electronics category. Designed for smartphones usage.
+PROD00203,Coffee Maker 203,Home,Appliances,MaxLife,64978,3.5,1215,Coffee Maker 203 from the Home category. Designed for appliances usage.
+PROD00204,Cloud Computing 204,Books,Business,Prime,58216,3.2,1239,Cloud Computing 204 from the Books category. Designed for business usage.
+PROD00205,Mechanical Keyboard 205,Electronics,Smartphones,UrbanX,73378,4.6,435,Mechanical Keyboard 205 from the Electronics category. Designed for smartphones usage.
+PROD00206,Smartphone 206,Electronics,Smartphones,Nova,46045,3.1,76,Smartphone 206 from the Electronics category. Designed for smartphones usage.
+PROD00207,Deep Learning 207,Books,Fiction,UrbanX,43698,4.8,110,Deep Learning 207 from the Books category. Designed for fiction usage.
+PROD00208,Smartphone 208,Electronics,Wearables,TechPro,37573,4.2,1426,Smartphone 208 from the Electronics category. Designed for wearables usage.
+PROD00209,Deep Learning 209,Books,Fiction,MaxLife,23553,4.9,1195,Deep Learning 209 from the Books category. Designed for fiction usage.
+PROD00210,Moisturizer 210,Beauty,Skincare,UrbanX,42611,3.7,786,Moisturizer 210 from the Beauty category. Designed for skincare usage.
+PROD00211,Mechanical Keyboard 211,Electronics,Wearables,Nova,38681,3.9,259,Mechanical Keyboard 211 from the Electronics category. Designed for wearables usage.
+PROD00212,Database Systems 212,Books,AI,MaxLife,54531,4.0,1435,Database Systems 212 from the Books category. Designed for ai usage.
+PROD00213,Running Shoes 213,Fashion,Accessories,Nova,69629,5.0,1000,Running Shoes 213 from the Fashion category. Designed for accessories usage.
+PROD00214,Software Engineering 214,Books,Fiction,Prime,41781,3.5,1187,Software Engineering 214 from the Books category. Designed for fiction usage.
+PROD00215,Football 215,Sports,Outdoor,MaxLife,74044,4.0,1304,Football 215 from the Sports category. Designed for outdoor usage.
+PROD00216,Bedsheet 216,Home,Storage,MaxLife,30802,4.4,406,Bedsheet 216 from the Home category. Designed for storage usage.
+PROD00217,Wireless Headphones 217,Electronics,Audio,Prime,15755,4.5,434,Wireless Headphones 217 from the Electronics category. Designed for audio usage.
+PROD00218,Gym Gloves 218,Sports,Cricket,Nova,44049,3.7,1315,Gym Gloves 218 from the Sports category. Designed for cricket usage.
+PROD00219,Casual Jacket 219,Fashion,Shoes,UrbanX,33646,4.6,640,Casual Jacket 219 from the Fashion category. Designed for shoes usage.
+PROD00220,Perfume 220,Beauty,Personal Care,UrbanX,1102,3.2,692,Perfume 220 from the Beauty category. Designed for personal care usage.
+PROD00221,Face Cream 221,Beauty,Fragrance,MaxLife,4115,4.7,407,Face Cream 221 from the Beauty category. Designed for fragrance usage.
+PROD00222,Body Lotion 222,Beauty,Makeup,Prime,4959,4.3,996,Body Lotion 222 from the Beauty category. Designed for makeup usage.
+PROD00223,Track Pants 223,Fashion,Jackets,UrbanX,60915,4.6,857,Track Pants 223 from the Fashion category. Designed for jackets usage.
+PROD00224,Computer Networks 224,Books,Programming,UrbanX,74347,4.4,656,Computer Networks 224 from the Books category. Designed for programming usage.
+PROD00225,Yoga Mat 225,Sports,Yoga,TechPro,43778,4.6,734,Yoga Mat 225 from the Sports category. Designed for yoga usage.
+PROD00226,Laptop 226,Electronics,Smartphones,Nova,44752,5.0,1293,Laptop 226 from the Electronics category. Designed for smartphones usage.
+PROD00227,Sports Bag 227,Sports,Running,MaxLife,51360,3.4,249,Sports Bag 227 from the Sports category. Designed for running usage.
+PROD00228,Face Wash 228,Beauty,Makeup,UrbanX,54545,3.2,496,Face Wash 228 from the Beauty category. Designed for makeup usage.
+PROD00229,Sunscreen 229,Beauty,Fragrance,TechPro,69124,3.6,239,Sunscreen 229 from the Beauty category. Designed for fragrance usage.
+PROD00230,Lipstick 230,Beauty,Skincare,Nova,58465,4.0,998,Lipstick 230 from the Beauty category. Designed for skincare usage.
+PROD00231,Cricket Bat 231,Sports,Running,UrbanX,63668,4.5,1082,Cricket Bat 231 from the Sports category. Designed for running usage.
+PROD00232,Shampoo 232,Beauty,Makeup,Nova,67951,4.4,281,Shampoo 232 from the Beauty category. Designed for makeup usage.
+PROD00233,Denim Jacket 233,Fashion,Shoes,Prime,68763,3.2,646,Denim Jacket 233 from the Fashion category. Designed for shoes usage.
+PROD00234,Bluetooth Speaker 234,Electronics,Accessories,UrbanX,61493,4.8,221,Bluetooth Speaker 234 from the Electronics category. Designed for accessories usage.
+PROD00235,Yoga Mat 235,Sports,Outdoor,MaxLife,41212,4.3,439,Yoga Mat 235 from the Sports category. Designed for outdoor usage.
+PROD00236,Lipstick 236,Beauty,Haircare,UrbanX,36560,4.1,913,Lipstick 236 from the Beauty category. Designed for haircare usage.
+PROD00237,Software Engineering 237,Books,Programming,TechPro,20942,3.5,41,Software Engineering 237 from the Books category. Designed for programming usage.
+PROD00238,Skipping Rope 238,Sports,Yoga,Nova,27375,4.1,1135,Skipping Rope 238 from the Sports category. Designed for yoga usage.
+PROD00239,Shampoo 239,Beauty,Makeup,UrbanX,32388,3.3,647,Shampoo 239 from the Beauty category. Designed for makeup usage.
+PROD00240,Skipping Rope 240,Sports,Outdoor,Prime,6947,3.3,974,Skipping Rope 240 from the Sports category. Designed for outdoor usage.
+PROD00241,Machine Learning 241,Books,Programming,Prime,7350,3.2,812,Machine Learning 241 from the Books category. Designed for programming usage.
+PROD00242,Casual Shoes 242,Fashion,Accessories,Prime,46911,3.6,415,Casual Shoes 242 from the Fashion category. Designed for accessories usage.
+PROD00243,Machine Learning 243,Books,Fiction,Prime,74720,3.3,1440,Machine Learning 243 from the Books category. Designed for fiction usage.
+PROD00244,Wall Decor 244,Home,Kitchen,UrbanX,61299,3.9,468,Wall Decor 244 from the Home category. Designed for kitchen usage.
+PROD00245,Sports Sneakers 245,Fashion,Accessories,UrbanX,51689,3.4,1372,Sports Sneakers 245 from the Fashion category. Designed for accessories usage.
+PROD00246,Body Lotion 246,Beauty,Makeup,Prime,4265,3.1,241,Body Lotion 246 from the Beauty category. Designed for makeup usage.
+PROD00247,Body Lotion 247,Beauty,Fragrance,TechPro,37295,4.5,1247,Body Lotion 247 from the Beauty category. Designed for fragrance usage.
+PROD00248,Skipping Rope 248,Sports,Running,Nova,53473,4.6,229,Skipping Rope 248 from the Sports category. Designed for running usage.
+PROD00249,Moisturizer 249,Beauty,Personal Care,UrbanX,70127,3.9,1219,Moisturizer 249 from the Beauty category. Designed for personal care usage.
+PROD00250,Dining Set 250,Home,Furniture,TechPro,72119,3.3,997,Dining Set 250 from the Home category. Designed for furniture usage.
